@@ -1,3 +1,8 @@
+0. Install MongoHub: 
+
+- Run `ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)" < /dev/null 2> /dev/null ; brew install caskroom/cask/brew-cask 2> /dev/null`
+- Run `brew cask install mongohub`
+
 1. In inbound rules for the security group of the EC2 instance add a TCP rule for port 27017 (and 28017 for http interface)
 
 2. In /etc/mongod.conf: 
