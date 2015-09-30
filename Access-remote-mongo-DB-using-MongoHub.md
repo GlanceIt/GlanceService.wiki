@@ -6,6 +6,7 @@
 1. In inbound rules for the security group of the EC2 instance add a TCP rule for port 27017 (and 28017 for http interface)
 
 2. In /etc/mongod.conf: 
+
 - Comment out bind_ip=127.0.0.1 in order to listen to external interfaces (e.g. remote connections)
 - Uncomment httpinterface=true if you want to use the http interface
 
