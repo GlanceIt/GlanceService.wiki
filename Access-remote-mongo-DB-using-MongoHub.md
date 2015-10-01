@@ -21,6 +21,7 @@ run `sudo restart mongod`
 #### 5- Use the http interface: 
 Hit the EC2 instance address with port 28017 to see the http interface
 
+
 #### Ref
 - http://ghosttx.com/2012/03/how-to-connect-to-a-remote-mongodb-server-with-mongohub-for-mac/
 - http://stackoverflow.com/questions/14653938/remotely-connecting-to-mongodb-http-interface-on-ec2-server
