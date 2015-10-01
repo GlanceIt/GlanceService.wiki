@@ -14,13 +14,13 @@ In inbound rules for the security group of the EC2 instance add a TCP rule for p
 #### 3- Restart mongod 
 run `sudo restart mongod`
 
-#### Ref
-- http://ghosttx.com/2012/03/how-to-connect-to-a-remote-mongodb-server-with-mongohub-for-mac/
-- http://stackoverflow.com/questions/14653938/remotely-connecting-to-mongodb-http-interface-on-ec2-server
-
 #### 4- Configure DB in MongoHub
 - Add EC2 name as Address and 27017 as port and the database name to MongoHub. 
 - Double click on the new DB and enjoy! 
 
 #### 5- Use the http interface: 
 Hit the EC2 instance address with port 28017 to see the http interface
+
+#### Ref
+- http://ghosttx.com/2012/03/how-to-connect-to-a-remote-mongodb-server-with-mongohub-for-mac/
+- http://stackoverflow.com/questions/14653938/remotely-connecting-to-mongodb-http-interface-on-ec2-server
