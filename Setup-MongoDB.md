@@ -64,6 +64,11 @@ in mongo CLI, run:
 
 `db.runCommand({geoNear: "spotcollection",  near: {type: "Point", coordinates: [-117.751724, 33.650691]}, spherical: true})`
 
+### Make spot index unique!
+The spot index (for example "Starbucks-Irvine-1") must be unique. To guarantee this on any insert, run this in mongo CLI: 
+
+`db.spotcollection.ensureIndex({index:1}, {unique:true});`
+
 ### Auto start MongoDB daemon on startup
 1. create a /data folder in your project folder. Then to make DB files in the DB folder (dppath) accessible by mongodb, run the following commands ([found here](http://stackoverflow.com/a/22623543)): 
  1. "sudo chown -R mongodb %dbpath%"
