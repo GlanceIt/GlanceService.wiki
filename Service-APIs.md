@@ -1,0 +1,9 @@
+##/spots 
+
+### PUT: 
+
+
+##/ratings
+
+### POST: 
+
