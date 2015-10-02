@@ -15,59 +15,6 @@ Example:
 
 `db.spotcollection.insert({ "_id" : ObjectId("55f8396599de16a96789e0e2"), "name" : "Starbucks", "index" : "Starbucks-Irvine-1", "aspects" : { "Wifi" : { "rating" : 3, "count" : 150 }, "Staff" : { "rating" : 3, "count" : 155 }, "Coffee" : { "rating" : 3, "count" : 140 }, "Seating" : { "rating" : 2.5, "count" : 180 }, "Parking" : { "rating" : 3, "count" : 105 }, "Overall" : { "rating" : 3, "count" : 206 } }, "Image" : "https://s3-us-west-2.amazonaws.com/spot-images/Spot1.png", "address" : { "Street" : "6364 Irvine Blvd", "City" : "Irvine", "State" : "CA", "Zip" : 92620 }, "Location" : { "type" : "Point", "coordinates" : [ -117.740779, 33.697333 ] } })`
 
-#### Create 2dSphere index 
-in mongo CLI, run:
-
-`db.spotcollection.createIndex({"Location": "2dsphere"})`
-
-the output should look like: 
-`{
-	"createdCollectionAutomatically" : false,
-	"numIndexesBefore" : 1,
-	"numIndexesAfter" : 2,
-	"ok" : 1
-}`
-
-To verify that the index is created, run: 
-
-`db.spotcollection.getIndexes()`
-
-the output should look like: 
-
-`[
-	{
-		"v" : 1,
-		"key" : {
-			"_id" : 1
-		},
-		"name" : "_id_",
-		"ns" : "testDB.spotcollection"
-	},
-	{
-		"v" : 1,
-		"key" : {
-			"Location" : "2dsphere"
-		},
-		"name" : "Location_2dsphere",
-		"ns" : "testDB.spotcollection",
-		"2dsphereIndexVersion" : 2
-	}
-]
-`
-
-#### Sort spots on distance 
-in the mongo CLI, run:
-
-`db.spotcollection.aggregate([{$geoNear: {near: {type: "Point", coordinates: [-117.751724, 33.650691]}, distanceField: "dist.calculated", num: 5, spherical: true}}])`
-
-in mongo CLI, run:
-
-`db.runCommand({geoNear: "spotcollection",  near: {type: "Point", coordinates: [-117.751724, 33.650691]}, spherical: true})`
-
-### Make spot index unique!
-The spot index (for example "Starbucks-Irvine-1") must be unique. To guarantee this on any insert, run this in mongo CLI: 
-
-`db.spotcollection.ensureIndex({index:1}, {unique:true});`
 
 ### Auto start MongoDB daemon on startup
 1. create a /data folder in your project folder. Then to make DB files in the DB folder (dppath) accessible by mongodb, run the following commands ([found here](http://stackoverflow.com/a/22623543)): 
