@@ -1,4 +1,4 @@
-#### Create 2dSphere index 
+### Create 2dSphere index 
 in mongo CLI, run:
 
 `db.spotcollection.createIndex({"Location": "2dsphere"})`
@@ -38,7 +38,7 @@ the output should look like:
 ]
 `
 
-#### Sort spots on distance 
+### Sort spots on distance 
 in the mongo CLI, run:
 
 `db.spotcollection.aggregate([{$geoNear: {near: {type: "Point", coordinates: [-117.751724, 33.650691]}, distanceField: "dist.calculated", num: 5, spherical: true}}])`
