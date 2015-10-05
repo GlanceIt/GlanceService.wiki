@@ -1,10 +1,10 @@
 ## 1. Rate a spot
 To post "ratingUser" 's rating for "sampleSpot": 
 
-Send a **POST** request to **/ratings/sampleSpot** with the following body: 
+Send a **POST** request to **/ratings/sampleSpot** with the following request body: 
 
 `{"User": "ratingUser",
-  "Ratings": {
+  "Ratings": { \n
     "Wifi": 1,
     "Staff": 2,
     "Coffee": 3,
