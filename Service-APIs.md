@@ -3,11 +3,11 @@ To add a new spot with the name **spot_name**:
 
 - Send a **POST** request to **/spots** with the following request body:
 
-`{"name":"spot_name","address":{"Street":"55 Spectrum Center Dr","City":"Irvine","State":"CA","Zip":92618}, "Contacts":{"Phone":"(949)323-8374", "Facebook":"www.facebook.com", "Twitter":"www.twitter.com", "Instagram":"www.instagram.com", "Website":"Starbucks.com"}}`
+`{"name":"spot_name","address":{"Street":"spot_street","City":"spot_city","State":"spot_state","Zip":spot_zip}, "Contacts":{"Phone":"spot_phone", "Facebook":"spot_facebook", "Twitter":"spot_twitter", "Instagram":"spot_instagram", "Website":"spot_website"}}`
 
 - **Note**: all the keys are case-sensitive ("name", "address", "Street", ...)
 - **Note**: all the address fields (Street, City, State, Zip) must be non-empty. Contacts can be empty (will be defaulted to empty strings" 
-- **Note**: the spot index will be "spot name" + "-" + "spot city" + "-" + n (index of this spot name in this city). So the new spot can be accessed at **website/spots/spot_name-spot_city-n**
+- **Note**: the spot index will be **spot_name** + **-** + **spot city** + **-** + **n** (index of this spot name in this city). So the new spot can be accessed at **website/spots/spot_name-spot_city-n**
 
 
 
