@@ -1,7 +1,7 @@
 ## 1. Rate a spot
 To post "ratingUser" 's rating for "sampleSpot": 
 
-Send a **POST** request to **/ratings/sampleSpot** with the following request body: 
+- Send a **POST** request to **/ratings/sampleSpot** with the following request body: 
 
 `{"User": "ratingUser",
   "Ratings": {
@@ -14,5 +14,5 @@ Send a **POST** request to **/ratings/sampleSpot** with the following request bo
   }
 }`
 
-**Note**: ratings must be > 0 and < 5 (API will return an error otherwise)
+- **Note**: ratings must be > 0 and < 5 (API will return an error otherwise)
 
