@@ -7,7 +7,7 @@ To add a new spot with the name **spot_name**:
 
 - **Note**: all the keys are case-sensitive ("name", "address", "Street", ...)
 - **Note**: all the address fields (Street, City, State, Zip) must be non-empty. Contacts can be empty (will be defaulted to empty strings" 
-- **Note**: the spot index will be **spot_name** + **-** + **spot city** + **-** + **n** (index of this spot name in this city). So the new spot can be accessed at **website/spots/spot_name-spot_city-n**
+- **Note**: the spot index will be "**spot_name-spot city-n**" (index of this spot name in this city). So the new spot can be accessed at **website/spots/spot_name-spot_city-n**
 
 
 
