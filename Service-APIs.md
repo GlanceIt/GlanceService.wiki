@@ -3,7 +3,6 @@ To post "ratingUser" 's rating for "sampleSpot":
 
 - Send a **POST** request to **/ratings/sampleSpot** with the following request body: 
 
-***
 `{"User": "ratingUser",
   "Ratings": {
     "Wifi": 1,
