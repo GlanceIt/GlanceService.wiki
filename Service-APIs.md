@@ -11,7 +11,7 @@ To add a new spot with the name **spot_name**:
 - **Note**: the new spot can be accessed at **website/spots/spot_name-spot_city-n**
 
 ## 2. Rate a spot
-To store **ratingUser**'s rating for **sampleSpotIndex** (example: Starbucks-Irvine-10): 
+To add/update **ratingUser**'s rating for **sampleSpotIndex** (example: Starbucks-Irvine-10): 
 
 - Send a **POST** request to **/ratings/sampleSpot** with the following request body: 
 
@@ -27,6 +27,6 @@ To store **ratingUser**'s rating for **sampleSpotIndex** (example: Starbucks-Irv
 }`
 
 - **Note**: all the keys are case-sensitive ("User", "Ratings", "Wifi", ...)
-- **Note**: ratings must be > 0 and < 5 (API will return an error otherwise)
-- **Note**: all the ratings must be provided 
+- **Note**: ratings must be whole numbers > 0 and < 5 (API will return an error otherwise)
+- **Note**: ratings for all the aspects must be provided 
 - **Note**: adding these ratings will automatically update the average rating of the spot **sampleSpot**
