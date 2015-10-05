@@ -1,5 +1,5 @@
 ## 1. Rate a spot
-To post "ratingUser" 's rating for "sampleSpot": 
+To post **ratingUser**'s rating for **sampleSpot**: 
 
 - Send a **POST** request to **/ratings/sampleSpot** with the following request body: 
 
