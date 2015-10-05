@@ -1,5 +1,5 @@
 ## 1. Add a new spot 
-To add a new spot: 
+To add a new spot with the name **spot_name**: 
 
 - Send a **POST** request to **/spots** with the following request body:
 
