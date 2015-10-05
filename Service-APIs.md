@@ -3,7 +3,7 @@ To post "ratingUser" 's rating for "sampleSpot":
 
 Send a **POST** request to **/ratings/sampleSpot** with the following request body: 
 
-`{"User": "ratingUser",
+{"User": "ratingUser",
 
   "Ratings": {
 
@@ -20,7 +20,8 @@ Send a **POST** request to **/ratings/sampleSpot** with the following request bo
     "Overall": 5
 
   }
-}`
+
+}
 
 **Note**: ratings must be > 0 and < 5 (API will return an error otherwise)
 
