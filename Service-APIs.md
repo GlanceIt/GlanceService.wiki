@@ -14,5 +14,5 @@ Send a POST request to /ratings/sampleSpot with the following body:
   }
 }`
 
-**Note: ratings must be > 0 and < 5 (API will return an error otherwise) 
+**Note**: ratings must be > 0 and < 5 (API will return an error otherwise)
 
