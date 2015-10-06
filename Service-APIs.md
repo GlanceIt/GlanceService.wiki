@@ -10,7 +10,17 @@ To add a new spot with the name **spot_name**:
 - **Note**: the spot index will be "**spot_name-spot city-n**" (with n being the increment of the number of spots with the same name in the same city). 
 - **Note**: the new spot can be accessed at **website/spots/spot_name-spot_city-n**
 
-## 2. Rate a spot
+## 2. Modify an existing spot 
+To modify an existing spot with the index **spot_index**: 
+
+- Send a **PUT** request to **/spots/spot_index** with the following request body:
+
+`{"address":{"Street":"spot_street","City":"spot_city","State":"spot_state","Zip":spot_zip}, "Contacts":{"Phone":"spot_phone", "Facebook":"spot_facebook", "Twitter":"spot_twitter", "Instagram":"spot_instagram", "Website":"spot_website"}}`
+
+- **Note**: all the keys are case-sensitive ("name", "address", "Street", ...)
+- **Note**: all the address fields (Street, City, State, Zip) must be non-empty. Contacts can be empty (will stay unchanged)
+
+## 3. Rate a spot
 To add/update **ratingUser**'s rating for **sampleSpotIndex** (example: Starbucks-Irvine-10): 
 
 - Send a **POST** request to **/ratings/sampleSpot** with the following request body: 
