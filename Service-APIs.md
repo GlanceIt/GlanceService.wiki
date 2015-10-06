@@ -6,7 +6,7 @@ To add a new spot with the name **spot_name**:
 `{"name":"spot_name","address":{"Street":"spot_street","City":"spot_city","State":"spot_state","Zip":spot_zip}, "Contacts":{"Phone":"spot_phone", "Facebook":"spot_facebook", "Twitter":"spot_twitter", "Instagram":"spot_instagram", "Website":"spot_website"}}`
 
 - **Note**: all the keys are case-sensitive ("name", "address", "Street", ...)
-- **Note**: all the address fields (Street, City, State, Zip) must be non-empty. Contacts can be empty (will be defaulted to empty strings" 
+- **Note**: all the address fields (Street, City, State, Zip) must be non-empty. Contacts can be empty (will be defaulted to empty strings)
 - **Note**: the spot index will be "**spot_name-spot city-n**" (with n being the increment of the number of spots with the same name in the same city). 
 - **Note**: the new spot can be accessed at **website/spots/spot_name-spot_city-n**
 
