@@ -1,5 +1,6 @@
 Welcome to the GlanceService wiki!
 
+[Service APIs](https://github.com/ltmk/GlanceService/wiki/Service-APIs)
 
 [Setup MongoDB](https://github.com/ltmk/GlanceService/wiki/Setup-MongoDB)
 
