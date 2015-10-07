@@ -40,3 +40,18 @@ To add/update **ratingUser**'s rating for **sampleSpotIndex** (example: Starbuck
 - **Note**: ratings must be whole numbers > 0 and < 5 (API will return an error otherwise)
 - **Note**: ratings for all the aspects must be provided 
 - **Note**: adding these ratings will automatically update the average rating of the spot **sampleSpot**
+
+## 4. Add a new user 
+To add a new user with the id **user_id**: 
+
+- Send a **POST** request to **/users** with the following request body:
+
+`{
+"UserId": "user_id", 
+"FirstName": "user_firstname", 
+"LastName": "user_lastname",
+"Email": "user_email"
+}`
+
+- **Note**: all the keys are case-sensitive ("UserId", "FirstName", "LastName", ...)
+- **Note**: **UserId**, **FirstName** and **LastName** must be non-empty
