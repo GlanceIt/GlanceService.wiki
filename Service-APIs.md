@@ -61,11 +61,9 @@ To modify an existing user with the id **user_id**:
 
 - Send a **PUT** request to **/users/user_id** with the following request body:
 
-`{
-"FirstName": "user_firstname", 
+`{"FirstName": "user_firstname", 
 "LastName": "user_lastname",
-"Email": "user_email"
-}`
+"Email": "user_email"}`
 
 - **Note**: all the keys are case-sensitive ("FirstName", "LastName", ...)
 - **Note**: **FirstName** and **LastName** must be non-empty
