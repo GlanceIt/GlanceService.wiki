@@ -54,3 +54,6 @@ The spot index (for example "Starbucks-Irvine-1") must be unique. To guarantee t
 
 ### Create index for user ratings
 `db.ratingcollection.createIndex({User:1, Spot:1}, {unique:true});`
+
+### Create index for user id 
+`db.usercollection.createIndex({UserId:1}, {unique:true});` 
