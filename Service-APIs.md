@@ -23,7 +23,7 @@ To modify an existing spot with the index **spot_index**:
 ## 3. Rate a spot
 To add/update **ratingUser**'s rating for **sampleSpotIndex** (example: Starbucks-Irvine-10): 
 
-- Send a **POST** request to **/ratings/sampleSpot** with the following request body: 
+- Send a **PUT** request to **/ratings/sampleSpot** with the following request body: 
 
 `{"User": "ratingUser",
   "Ratings": {
