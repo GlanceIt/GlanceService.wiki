@@ -55,3 +55,17 @@ To add a new user with the id **user_id**:
 
 - **Note**: all the keys are case-sensitive ("UserId", "FirstName", "LastName", ...)
 - **Note**: **UserId**, **FirstName** and **LastName** must be non-empty
+
+## 5. Modify an existing user 
+To modify an existing user with the id **user_id**: 
+
+- Send a **PUT** request to **/users/user_id** with the following request body:
+
+`{
+"FirstName": "user_firstname", 
+"LastName": "user_lastname",
+"Email": "user_email"
+}`
+
+- **Note**: all the keys are case-sensitive ("FirstName", "LastName", ...)
+- **Note**: **FirstName** and **LastName** must be non-empty
