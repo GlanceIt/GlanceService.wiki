@@ -67,3 +67,13 @@ To modify an existing user with the id **user_id**:
 
 - **Note**: all the keys are case-sensitive ("FirstName", "LastName", ...)
 - **Note**: **FirstName** and **LastName** must be non-empty
+
+## 6. Get spot images
+To get the image URLs for the spot with index **spot_index**: 
+
+- Send a **GET** request to **/images/spot/spot_index** 
+
+To get images for a specific **my_tag**: 
+
+- Send a **GET** request to **/images/spot/spot_index/tag/my_tag** 
+
