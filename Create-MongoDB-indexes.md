@@ -1,3 +1,5 @@
+## 1. Spot Collection
+
 ### Create 2dSphere index 
 in mongo CLI, run:
 
@@ -52,16 +54,21 @@ The spot index (for example "Starbucks-Irvine-1") must be unique. To guarantee t
 
 `db.spotcollection.ensureIndex({index:1}, {unique:true});`
 
+## 2. Rating Collection 
+
 ### Create index for user ratings
 `db.ratingcollection.createIndex({User:1, Spot:1}, {unique:true});`
+
+## 3. User Collection 
 
 ### Create index for user id 
 `db.usercollection.createIndex({UserId:1}, {unique:true});` 
 
-## 4. Image collection 
+## 4. Image Collection 
 db.imagecollection.createIndex({Spot:1, ImageIndex:1}, {unique:true});
 
 Sample data: 
+
 `{
   "_id": ObjectId("561617f9f670e86bc2693e31"),
   "Spot": "Starbucks-Irvine-1",
