@@ -1,6 +1,6 @@
 ## 1. Spot Collection
 
-### Create 2dSphere index 
+#### Create 2dSphere index 
 in mongo CLI, run:
 
 `db.spotcollection.createIndex({"Location": "2dsphere"})`
@@ -40,7 +40,7 @@ the output should look like:
 ]
 `
 
-### Sort spots on distance 
+#### Sort spots on distance 
 in the mongo CLI, run:
 
 `db.spotcollection.aggregate([{$geoNear: {near: {type: "Point", coordinates: [-117.751724, 33.650691]}, distanceField: "dist.calculated", num: 5, spherical: true}}])`
@@ -49,19 +49,19 @@ in mongo CLI, run:
 
 `db.runCommand({geoNear: "spotcollection",  near: {type: "Point", coordinates: [-117.751724, 33.650691]}, spherical: true})`
 
-### Make spot index unique!
+#### Make spot index unique!
 The spot index (for example "Starbucks-Irvine-1") must be unique. To guarantee this on any insert, run this in mongo CLI: 
 
 `db.spotcollection.ensureIndex({index:1}, {unique:true});`
 
 ## 2. Rating Collection 
 
-### Create index for user ratings
+#### Create index for user ratings
 `db.ratingcollection.createIndex({User:1, Spot:1}, {unique:true});`
 
 ## 3. User Collection 
 
-### Create index for user id 
+#### Create index for user id 
 `db.usercollection.createIndex({UserId:1}, {unique:true});` 
 
 ## 4. Image Collection 
