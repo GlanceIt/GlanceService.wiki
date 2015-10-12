@@ -57,3 +57,19 @@ The spot index (for example "Starbucks-Irvine-1") must be unique. To guarantee t
 
 ### Create index for user id 
 `db.usercollection.createIndex({UserId:1}, {unique:true});` 
+
+## 4. Image collection 
+db.imagecollection.createIndex({Spot:1, ImageIndex:1}, {unique:true});
+
+Sample data: 
+`{
+  "_id": ObjectId("561617f9f670e86bc2693e31"),
+  "Spot": "Starbucks-Irvine-1",
+  "ImageIndex": 1,
+  "ImageUrl": "https://s3-us-west-2.amazonaws.com/spot-images/Spot1.png",
+  "Tag": "Seating",
+  "UploadDate": "10-08-2015",
+  "UserID": "Admin2",
+  "Likes": 1,
+  "Valid": true
+}`
