@@ -65,7 +65,7 @@ The spot index (for example "Starbucks-Irvine-1") must be unique. To guarantee t
 `db.usercollection.createIndex({UserId:1}, {unique:true});` 
 
 ## 4. Image Collection 
-db.imagecollection.createIndex({Spot:1, ImageIndex:1}, {unique:true});
+`db.imagecollection.createIndex({Spot:1, ImageIndex:1}, {unique:true});`
 
 Sample data: 
 
