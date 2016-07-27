@@ -10,8 +10,8 @@
 on the command line run:
 `mongo localhost:27017/spotDB`
 
-#### Insert data example
-[]
+#### Insert sample data using CLI
+Refer to [how to insert sample data page](https://github.com/ltmk/GlanceService/wiki/Insert-Sample-Data) to see how to add sample data using CLI. 
 
 ### Auto start MongoDB daemon on startup
 1. create a /data folder in your project folder. Then to make DB files in the DB folder (dppath) accessible by mongodb, run the following commands ([found here](http://stackoverflow.com/a/22623543)): 
