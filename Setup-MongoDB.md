@@ -10,11 +10,8 @@
 on the command line run:
 `mongo localhost:27017/spotDB`
 
-#### Insert data 
-Example: 
-
-`db.spotcollection.insert({ "_id" : ObjectId("55f8396599de16a96789e0e2"), "name" : "Starbucks", "index" : "Starbucks-Irvine-1", "aspects" : { "Wifi" : { "rating" : 3, "count" : 150 }, "Staff" : { "rating" : 3, "count" : 155 }, "Coffee" : { "rating" : 3, "count" : 140 }, "Seating" : { "rating" : 2.5, "count" : 180 }, "Parking" : { "rating" : 3, "count" : 105 }, "Overall" : { "rating" : 3, "count" : 206 } }, "Image" : "https://s3-us-west-2.amazonaws.com/spot-images/Spot1.png", "address" : { "Street" : "6364 Irvine Blvd", "City" : "Irvine", "State" : "CA", "Zip" : 92620 }, "Location" : { "type" : "Point", "coordinates" : [ -117.740779, 33.697333 ] } })`
-
+#### Insert data example
+[]
 
 ### Auto start MongoDB daemon on startup
 1. create a /data folder in your project folder. Then to make DB files in the DB folder (dppath) accessible by mongodb, run the following commands ([found here](http://stackoverflow.com/a/22623543)): 
