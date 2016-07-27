@@ -1,4 +1,4 @@
-#### Install MongoDB
+### Install MongoDB
 * `sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv 7F0CEB10`
 * `echo "deb http://repo.mongodb.org/apt/ubuntu trusty/mongodb-org/3.0 multiverse" | sudo tee /etc/apt/sources.list.d/mongodb-org-3.0.list`
 * `sudo apt-get update`
@@ -6,11 +6,11 @@
 * run mongod in a separate tab to start the mongo daemon 
 * Follow [this tutorial](http://cwbuecheler.com/web/tutorials/2013/node-express-mongo) to create a DB and add data
 
-#### Connect to mongo DB CLI 
+### Connect to mongo DB CLI 
 on the command line run:
 `mongo localhost:27017/spotDB`
 
-#### Insert sample data using CLI
+### Insert sample data using CLI
 Refer to [how to insert sample data page](https://github.com/ltmk/GlanceService/wiki/Insert-Sample-Data) to see how to add sample data using CLI. 
 
 ### Auto start MongoDB daemon on startup
