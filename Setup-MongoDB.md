@@ -21,12 +21,12 @@ Refer to [how to insert sample data page](https://github.com/ltmk/GlanceService/
 2. Edit /etc/mongod.conf and change the dbpath to the path of the data folder in your app (~/GlanceApp/data here)
 3. run `sudo service mongod start`
 
-##### Use the remote mongo server (on the main server)
-* On your remote server (with mongo daemon running) in /etc/mongod.conf comment out `bind_ip = 127.0.0.1`
-* Make sure mongo DB port (27017) on the remote server is accessible from this server (security group settings)
-* Try connecting to remote mongod by running `mongo <remote-server>:27017/testDB` in cmd: 
+#### Use a remote mongo server (on the main server)
+1. On your remote server (with mongo daemon running) in /etc/mongod.conf comment out `bind_ip = 127.0.0.1`
+2. Make sure mongo DB port (27017) on the remote server is accessible from this server (security group settings)
+3. Try connecting to remote mongod by running `mongo <remote-server>:27017/testDB` in cmd: 
 example: `mongo ec2-54-148-250-227.us-west-2.compute.amazonaws.com:27017/testDB`
 
-* Query for the DB data by running `db.spotcollection.find().pretty()` in mongo CLI
-* Open app.js
-* Change `var db = monk('localhost:27017/testDB');` to `var db = monk('<remote-server>:27017/testDB');`
+4. Query for the DB data by running `db.spotcollection.find().pretty()` in mongo CLI
+5. Open app.js
+6. Change `var db = monk('localhost:27017/testDB');` to `var db = monk('<remote-server>:27017/testDB');`
