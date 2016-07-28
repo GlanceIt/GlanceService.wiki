@@ -77,3 +77,18 @@ To get images for a specific **my_tag**:
 
 - Send a **GET** request to **/images/spot/spot_index/tag/my_tag** 
 
+## 7. Search spots
+
+To get a sorted list of spots based on weighted sum of ratings: 
+
+Sent a **POST** request to **/search** with the following post body: 
+
+`{
+    "wifiWeight": <number>,
+    "staffWeight": <number>,
+    "coffeeWeight": <number>,
+    "seatingWeight": <number>,
+    "parkingWeight": <number>
+}`
+
+- **NOTE:** All unspecified weights will be defaulted to 1. 
