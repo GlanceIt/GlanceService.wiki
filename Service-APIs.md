@@ -81,7 +81,8 @@ To get images for a specific **my_tag**:
 
 To get a sorted list of spots based on weighted sum of ratings: 
 
-- Sent a **POST** request to **/search** with the following post body: 
+- Sent a **POST** request to **/search** with the following post body:
+ 
 `{
     "wifiWeight": <number>,
     "staffWeight": <number>,
