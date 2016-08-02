@@ -83,12 +83,15 @@ To get a sorted list of spots based on weighted sum of ratings:
 
 - Sent a **POST** request to **/search** with the following post body:
  
-`{
+`
+{ "weights":
+{
     "wifiWeight": <number>,
     "staffWeight": <number>,
     "coffeeWeight": <number>,
     "seatingWeight": <number>,
     "parkingWeight": <number>
+}
 }`
 
 - **NOTE:** All unspecified weights will be defaulted to 1. 
