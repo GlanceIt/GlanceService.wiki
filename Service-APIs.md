@@ -91,7 +91,7 @@ To get a sorted list of spots based on weighted sum of ratings:
     "coffeeWeight": <number>,
     "seatingWeight": <number>,
     "parkingWeight": <number>
-}
+}, "location": "6364 Spectrum, Irvine, CA"
 }`
 
 - **NOTE:** All unspecified weights will be defaulted to 1. 
