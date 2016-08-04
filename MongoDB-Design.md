@@ -3,7 +3,7 @@
 #### Create 2dSphere index 
 in mongo CLI, run:
 
-`db.spotcollection.createIndex({"Location": "2dsphere"})`
+`db.spotcollection.createIndex({"location": "2dsphere"})`
 
 the output should look like: 
 `{
