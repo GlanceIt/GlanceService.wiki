@@ -31,9 +31,9 @@ the output should look like:
 	{
 		"v" : 1,
 		"key" : {
-			"Location" : "2dsphere"
+			"location" : "2dsphere"
 		},
-		"name" : "Location_2dsphere",
+		"name" : "location_2dsphere",
 		"ns" : "testDB.spotcollection",
 		"2dsphereIndexVersion" : 2
 	}
@@ -57,7 +57,7 @@ The spot index (for example "Starbucks-Irvine-1") must be unique. To guarantee t
 ## 2. Rating Collection 
 
 #### Create index for user ratings
-`db.ratingcollection.createIndex({User:1, Spot:1}, {unique:true});`
+`db.ratingcollection.createIndex({user:1, spot:1}, {unique:true});`
 
 ## 3. User Collection 
 
