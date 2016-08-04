@@ -85,11 +85,11 @@ To get a sorted list of spots based on weighted sum of ratings:
  
 `{ "weights":
 {
-    "wifiWeight": <number>,`
-    "staffWeight": <number>,`
-    "coffeeWeight": <number>,`
-    "seatingWeight": <number>,`
-    "parkingWeight": <number>`
+    "wifiWeight": <number>,
+    "staffWeight": <number>,
+    "coffeeWeight": <number>,
+    "seatingWeight": <number>,
+    "parkingWeight": <number>
 }, 
 "location": "6364 Spectrum, Irvine, CA"
 }
