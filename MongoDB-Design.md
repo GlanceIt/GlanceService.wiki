@@ -71,12 +71,12 @@ Sample data:
 
 `{
   "_id": ObjectId("561617f9f670e86bc2693e31"),
-  "Spot": "Starbucks-Irvine-1",
-  "ImageIndex": 1,
-  "ImageUrl": "https://s3-us-west-2.amazonaws.com/spot-images/Spot1.png",
-  "Tag": "Seating",
-  "UploadDate": "10-08-2015",
-  "UserID": "Admin2",
-  "Likes": 1,
-  "Valid": true
+  "spot": "Starbucks-Irvine-1",
+  "imageIndex": 1,
+  "imageUrl": "https://s3-us-west-2.amazonaws.com/spot-images/Spot1.png",
+  "tag": "Seating",
+  "uploadDate": "10-08-2015",
+  "userID": "Admin2",
+  "likes": 1,
+  "valid": true
 }`
