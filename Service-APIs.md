@@ -91,7 +91,10 @@ To get a sorted list of spots based on weighted sum of ratings:
     "seatingWeight": <number>,
     "parkingWeight": <number>
 }, 
-"location": "6364 Spectrum, Irvine, CA"
+"location": "6364 Spectrum, Irvine, CA",
+"numOfResults": 5
 }
 
 - **NOTE:** All unspecified weights will be defaulted to 1. 
+- **NOTE:** If location is not specified, it will be defaulted to "38 Prism, Irvine, CA". 
+- **NOTE:** Default and maximum number of results is 100.
