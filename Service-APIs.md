@@ -3,7 +3,7 @@ To add a new spot with the name **spot_name**:
 
 - Send a **POST** request to **/spots** with the following request body:
 
-`{"name":"spot_name","address":{"Street":"spot_street","City":"spot_city","State":"spot_state","Zip":spot_zip}, "Contacts":{"Phone":"spot_phone", "Facebook":"spot_facebook", "Twitter":"spot_twitter", "Instagram":"spot_instagram", "Website":"spot_website"}}`
+`{"name":"spot_name","address":{"street":"spot_street","city":"spot_city","state":"spot_state","Zip":spot_zip}, "contacts":{"phone":"spot_phone", "facebook":"spot_facebook", "twitter":"spot_twitter", "instagram":"spot_instagram", "website":"spot_website"}}`
 
 - **Note**: all the keys are case-sensitive ("name", "address", "Street", ...)
 - **Note**: all the address fields (Street, City, State, Zip) must be non-empty. Contacts can be empty (will be defaulted to empty strings)
@@ -15,7 +15,7 @@ To modify an existing spot with the index **spot_index**:
 
 - Send a **PUT** request to **/spots/spot_index** with the following request body:
 
-`{"address":{"Street":"spot_street","City":"spot_city","State":"spot_state","Zip":spot_zip}, "Contacts":{"Phone":"spot_phone", "Facebook":"spot_facebook", "Twitter":"spot_twitter", "Instagram":"spot_instagram", "Website":"spot_website"}}`
+`{"address":{"street":"spot_street","city":"spot_city","state":"spot_state","zip":spot_zip}, "contacts":{"phone":"spot_phone", "facebook":"spot_facebook", "twitter":"spot_twitter", "instagram":"spot_instagram", "website":"spot_website"}}`
 
 - **Note**: all the keys are case-sensitive ("name", "address", "Street", ...)
 - **Note**: all the address fields (Street, City, State, Zip) must be non-empty. Contacts can be empty (will stay unchanged)
@@ -26,13 +26,13 @@ To add/update **ratingUser**'s rating for **sampleSpotIndex** (example: Starbuck
 - Send a **PUT** request to **/ratings/sampleSpot** with the following request body: 
 
 `{"User": "ratingUser",
-  "Ratings": {
-    "Wifi": 1,
-    "Staff": 2,
-    "Coffee": 3,
-    "Seating": 3,
-    "Parking": 4,
-    "Overall": 5
+  "ratings": {
+    "wifi": 1,
+    "staff": 2,
+    "coffee": 3,
+    "seating": 3,
+    "parking": 4,
+    "overall": 5
   }
 }`
 
