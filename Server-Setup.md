@@ -20,7 +20,7 @@
 `sudo apt-get install npm`
 
 ##### 4. (for website) Install express 
-`sudo apt-get install -g express` 
+`sudo npm install -g express` 
 
 ##### 5. Checkout the code
 `git clone https://github.com/ltmk/GlanceWebsite.git`  
