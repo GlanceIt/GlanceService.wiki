@@ -19,14 +19,14 @@
 ##### 3. Install npm (not needed for new versions of nodejs)
 `sudo apt-get install npm`
 
-##### 4. (for website) Install express 
+##### 4. Install express 
 `sudo npm install -g express` 
 
 ##### 5. Checkout the code
 `git clone https://github.com/ltmk/GlanceWebsite.git`  
 `git clone https://github.com/ltmk/GlanceService.git`
 
-##### 6. (for website) Install necessary node packages
+##### 6. Install necessary node packages
 * cd to the code directory (GlanceApp)
 * Run `npm install`
 
