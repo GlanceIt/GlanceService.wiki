@@ -21,6 +21,11 @@ Refer to [how to insert sample data page](https://github.com/ltmk/GlanceService/
 2. Edit /etc/mongod.conf and change the dbpath to the path of the data folder in your app (~/GlanceApp/data here)
 3. run `sudo service mongod start`
 
+### Connect to mongo db using remote MongoHub
+1. On the db server (with mongo daemon running) in /etc/mongod.conf comment out `bind_ip = 127.0.0.1`
+2. Give port 27017 access to the IP address running MongoHub
+3. Set a new connection with mongo db server name and port 27017 and the right db name ('spotDB' here) in MongoHub
+
 ### Use a remote mongo server (on the main server)
 1. On your remote server (with mongo daemon running) in /etc/mongod.conf comment out `bind_ip = 127.0.0.1`
 2. Make sure mongo DB port (27017) on the remote server is accessible from this server (security group settings)
