@@ -20,7 +20,12 @@ To modify an existing spot with the index **spot_index**:
 - **Note**: all the keys are case-sensitive ("name", "address", "Street", ...)
 - **Note**: all the address fields (Street, City, State, Zip) must be non-empty. Contacts can be empty (will stay unchanged)
 
-## 3. Rate a spot
+## 3. Get spot details
+To get an existing spot's details:
+
+- Send a **GET** request to **/spots/spot_index** 
+
+## 4. Rate a spot
 To add/update **ratingUser**'s rating for **sampleSpotIndex** (example: Starbucks-Irvine-10): 
 
 - Send a **PUT** request to **/ratings/sampleSpot** with the following request body: 
@@ -41,7 +46,7 @@ To add/update **ratingUser**'s rating for **sampleSpotIndex** (example: Starbuck
 - **Note**: ratings for all the aspects must be provided 
 - **Note**: adding these ratings will automatically update the average rating of the spot **sampleSpot**
 
-## 4. Add a new user 
+## 5. Add a new user 
 To add a new user with the id **user_id**: 
 
 - Send a **POST** request to **/users** with the following request body:
@@ -56,7 +61,7 @@ To add a new user with the id **user_id**:
 - **Note**: all the keys are case-sensitive ("UserId", "FirstName", "LastName", ...)
 - **Note**: **UserId**, **FirstName** and **LastName** must be non-empty
 
-## 5. Modify an existing user 
+## 6. Modify an existing user 
 To modify an existing user with the id **user_id**: 
 
 - Send a **PUT** request to **/users/user_id** with the following request body:
@@ -68,7 +73,7 @@ To modify an existing user with the id **user_id**:
 - **Note**: all the keys are case-sensitive ("FirstName", "LastName", ...)
 - **Note**: **FirstName** and **LastName** must be non-empty
 
-## 6. Get spot images
+## 7. Get spot images
 To get the image URLs for the spot with index **spot_index**: 
 
 - Send a **GET** request to **/images/spot/spot_index** 
@@ -77,7 +82,7 @@ To get images for a specific **my_tag**:
 
 - Send a **GET** request to **/images/spot/spot_index/tag/my_tag** 
 
-## 7. Search spots
+## 8. Search spots
 
 To get a sorted list of spots based on weighted sum of ratings: 
 
