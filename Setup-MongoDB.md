@@ -14,9 +14,7 @@ on the command line run:
 Refer to [how to insert sample data page](https://github.com/ltmk/GlanceService/wiki/Insert-Sample-Data) to see how to add sample data using CLI. 
 
 ### Connect to mongo db using remote MongoHub
-1. On the db server (with mongo daemon running) in /etc/mongod.conf comment out `bind_ip = 127.0.0.1`
-2. Give port 27017 access to the IP address running MongoHub
-3. Set a new connection with mongo db server name and port 27017 and the right db name ('spotDB' here) in MongoHub
+[Instructions on how to access Mongo DB using MongoHub](https://github.com/ltmk/GlanceService/wiki/Access-mongo-DB-using-MongoHub).
 
 ### Auto start MongoDB daemon on startup for custom DB location
 1. create a /data folder in the folder of your choice. Then to make DB files in the DB folder (dppath) accessible by mongodb, run the following commands ([found here](http://stackoverflow.com/a/22623543)): 
